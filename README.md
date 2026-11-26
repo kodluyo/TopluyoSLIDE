@@ -35,7 +35,7 @@ https://www.youtube.com/watch?v=bcyvZIoQp9A
 </div>
 <script>
   TopluyoSLIDE.HELPER();
-  document.body.innerHTML = TopluyoSLIDE(document.querySelector("#TopluyoSLIDE").textContent.trim("\n")
+  document.body.innerHTML = TopluyoSLIDE(document.querySelector("#TopluyoSLIDE").textContent.trim("\n"))
 </script>
 ```
 
